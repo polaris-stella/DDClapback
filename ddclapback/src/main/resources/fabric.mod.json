@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "ddclapback",
+  "version": "${version}",
+  "name": "DDClapback",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "${license}",
+  "icon": "assets/ddclapback/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "moe.pipo.ddclapback.client.DDClapbackClient"
+    ],
+    "main": [
+      "moe.pipo.ddclapback.DDClapback"
+    ],
+    "modmenu": [
+      "moe.pipo.ddclapback.client.gui.DdcModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

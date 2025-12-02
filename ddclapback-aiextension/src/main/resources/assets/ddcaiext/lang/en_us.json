@@ -1,0 +1,14 @@
+{
+  "text.autoconfig.assets.ddcaiext.title": "DDClapback AI Plugin Settings",
+  "text.autoconfig.assets.ddcaiext.option.proxyType": "Proxy type",
+  "text.autoconfig.assets.ddcaiext.option.proxyHost": "Proxy address",
+  "text.autoconfig.assets.ddcaiext.option.proxyPort": "Proxy port",
+  "text.autoconfig.assets.ddcaiext.option.apiHost": "API address",
+  "text.autoconfig.assets.ddcaiext.option.apiKey": "API Key",
+  "text.autoconfig.assets.ddcaiext.option.apiModel": "API model",
+  "text.autoconfig.assets.ddcaiext.option.generatorTemperature": "Generator temperature",
+  "text.autoconfig.assets.ddcaiext.option.generatorPrompt": "Generator prompt",
+  "text.autoconfig.assets.ddcaiext.option.detectorTemperature": "Detector temperature",
+  "text.autoconfig.assets.ddcaiext.option.detectorPrompt": "Detector prompt",
+  "text.autoconfig.assets.ddcaiext.option.maxRetries": "Max retries"
+}

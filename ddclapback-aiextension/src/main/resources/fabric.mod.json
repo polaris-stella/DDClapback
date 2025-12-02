@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "ddcaiext",
+  "version": "${version}",
+  "name": "DdcAIExtension",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "${license}",
+  "icon": "assets/ddcaiext/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "moe.pipo.ddclapback.ai.client.DdcAIExtClient"
+    ],
+    "main": [
+      "moe.pipo.ddclapback.ai.DdcAIExt"
+    ],
+    "modmenu": [
+      "moe.pipo.ddclapback.ai.client.DdcAIExtModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}",
+    "ddclapback": "*"
+  }
+}

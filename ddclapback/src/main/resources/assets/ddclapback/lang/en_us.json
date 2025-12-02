@@ -1,0 +1,12 @@
+{
+  "gui.ddclapback.title": "DDClapback Settings",
+  "gui.ddclapback.insultreceived": "You received an insult from %1$s: \"%2$s\"!",
+  "gui.ddclapback.insultgenerated": "rafted the following reply for you: %1$s",
+  "gui.ddclapback.fillhint": "Press %1$s to fill the reply into the chat's pre-edit field.",
+  "key.category.ddclapback": "DDClapback",
+  "key.ddclapback.fill_retort": "Fill Generated Comeback:",
+  "text.autoconfig.assets.ddclapback.option.trashTalkNotification": "Toggle insult notifications",
+  "text.autoconfig.assets.ddclapback.option.currentDetector": "Current insult detector",
+  "text.autoconfig.assets.ddclapback.option.currentGenerator": "Current insult generator"
+}
+

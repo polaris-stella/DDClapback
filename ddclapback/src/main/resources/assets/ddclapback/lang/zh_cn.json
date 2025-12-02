@@ -1,0 +1,11 @@
+{
+  "gui.ddclapback.title": "DD骂人 设置",
+  "gui.ddclapback.insultreceived": "你收到了来自 %1$s 的辱骂 \"%2$s\"！",
+  "gui.ddclapback.insultgenerated": "已自动为你草拟了以下回复： %1$s",
+  "gui.ddclapback.fillhint": "按 %1$s 将回复填入聊天框的预编辑文本中。",
+  "key.category.ddclapback": "DD骂人",
+  "key.ddclapback.fill_retort": "填充骂人话语：",
+  "text.autoconfig.assets.ddclapback.option.trashTalkNotification": "开关被骂提示",
+  "text.autoconfig.assets.ddclapback.option.currentDetector": "当前辱骂检测器",
+  "text.autoconfig.assets.ddclapback.option.currentGenerator": "当前辱骂生成器"
+}

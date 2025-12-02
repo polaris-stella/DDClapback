@@ -1,0 +1,14 @@
+{
+  "text.autoconfig.assets.ddcaiext.title": "DD骂人AI插件设置",
+  "text.autoconfig.assets.ddcaiext.option.proxyType": "代理类型",
+  "text.autoconfig.assets.ddcaiext.option.proxyHost": "代理地址",
+  "text.autoconfig.assets.ddcaiext.option.proxyPort": "代理端口",
+  "text.autoconfig.assets.ddcaiext.option.apiHost": "API 地址",
+  "text.autoconfig.assets.ddcaiext.option.apiKey": "API Key",
+  "text.autoconfig.assets.ddcaiext.option.apiModel": "API 模型",
+  "text.autoconfig.assets.ddcaiext.option.generatorTemperature": "生成器温度",
+  "text.autoconfig.assets.ddcaiext.option.generatorPrompt": "生成器提示词",
+  "text.autoconfig.assets.ddcaiext.option.detectorTemperature": "检测器温度",
+  "text.autoconfig.assets.ddcaiext.option.detectorPrompt": "检测器提示词",
+  "text.autoconfig.assets.ddcaiext.option.maxRetries": "最大重试次数"
+}
