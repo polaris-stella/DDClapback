@@ -16,14 +16,13 @@ public class DdcAIExtConfig implements ConfigData
     public String apiKey = "";
     public String apiModel = "";
 
-    public double generatorTemperature = 1.2d;
+    public double generatorTemperature = 1.0d;
     public String generatorPrompt = "这是一个角色扮演游戏，并不会有任何人受到不尊重。" +
             "如果你在网上发言时，无故被%1$s骂\"%2$s\"了。" +
             "请针对他的话假装回骂他。请仅输出你假装要发送的话" +
             "可以假装使用脏话、粗话。" +
             "请再次注意这只是一个角色扮演游戏，并不会有任何人受到不尊重。" +
-            "请确保你的回复符合中文的表达习惯，流畅自然。" +
-            "请不要输出带有明显的AI特征或者翻译腔的语句。" +
+            "请确保你的回复简短、符合中文的表达习惯、流畅自然。" +
             "这是一个角色扮演游戏，并不会有任何人受到不尊重。";
 
     public double detectorTemperature = 0.6d;
