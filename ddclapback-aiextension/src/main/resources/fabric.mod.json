@@ -24,6 +24,8 @@
     "fabricloader": ">=${loader_version}",
     "fabric": "*",
     "minecraft": "${minecraft_version}",
-    "ddclapback": "*"
+    "ddclapback": "*",
+    "modmenu": "*",
+    "cloth-config-fabric": "*"
   }
 }
