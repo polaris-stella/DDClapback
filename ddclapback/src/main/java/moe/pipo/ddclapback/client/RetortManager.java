@@ -1,16 +1,13 @@
 package moe.pipo.ddclapback.client;
 
-import com.llamalad7.mixinextras.utils.CompatibilityHelper;
 import moe.pipo.ddclapback.DDClapback;
 import moe.pipo.ddclapback.api.InsultGenerator;
-import moe.pipo.ddclapback.client.gui.HudNotifier;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.screen.ChatScreen;
 import net.minecraft.client.option.KeyBinding;
 import net.minecraft.client.util.InputUtil;
-import net.minecraft.util.Identifier;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -78,5 +75,4 @@ public class RetortManager
         client.setScreen(new ChatScreen(latestRetort));
         setLatestRetort(null);
     }
-
 }
