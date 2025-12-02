@@ -5,7 +5,7 @@ import me.shedaniel.autoconfig.annotation.Config;
 
 import java.net.Proxy;
 
-@Config(name = "assets.ddcaiext")
+@Config(name = "ddcaiext")
 public class DdcAIExtConfig implements ConfigData
 {
     public Proxy.Type proxyType = Proxy.Type.DIRECT;
