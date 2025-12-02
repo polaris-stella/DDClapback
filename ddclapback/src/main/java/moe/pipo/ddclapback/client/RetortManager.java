@@ -1,7 +1,9 @@
 package moe.pipo.ddclapback.client;
 
+import com.llamalad7.mixinextras.utils.CompatibilityHelper;
 import moe.pipo.ddclapback.DDClapback;
 import moe.pipo.ddclapback.api.InsultGenerator;
+import moe.pipo.ddclapback.client.gui.HudNotifier;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
 import net.minecraft.client.MinecraftClient;
@@ -10,13 +12,15 @@ import net.minecraft.client.option.KeyBinding;
 import net.minecraft.client.util.InputUtil;
 import net.minecraft.util.Identifier;
 
+import java.util.concurrent.CompletableFuture;
+
 public class RetortManager
 {
     private static final KeyBinding keyBinding = KeyBindingHelper.registerKeyBinding(new KeyBinding(
             "key.ddclapback.fill_retort",
             InputUtil.Type.KEYSYM,
             InputUtil.GLFW_KEY_PAGE_DOWN,
-            DDClapback.MOD_ID +  ".fill_retort")
+            DDClapback.MOD_ID + ".fill_retort")
     );
 
     private static String latestRetort = null;
@@ -63,10 +67,16 @@ public class RetortManager
     {
         if (latestRetort == null)
         {
-            return;
+            CompletableFuture.runAsync(() ->
+            {
+                String retort = currentGenerator.generate("", "");
+                setLatestRetort(retort);
+                fillRetorts();
+            });
         }
         MinecraftClient client = MinecraftClient.getInstance();
         client.setScreen(new ChatScreen(latestRetort));
+        setLatestRetort(null);
     }
 
 }
