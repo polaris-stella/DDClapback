@@ -25,6 +25,6 @@
     "fabric": "*",
     "minecraft": "${minecraft_version}",
     "modmenu": "*",
-    "cloth-config-fabric": "*"
+    "cloth-config": "*"
   }
 }
